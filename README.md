@@ -1,4 +1,4 @@
-# Sitio web oficial IUCMA Cintalapa
+# Sitio web oficial - IUCMA Cintalapa
 
 ## Abrirlo en tu computadora
 Abre la carpeta en VS Code > clic derecho en `index.html` > "Open with Live Server".
